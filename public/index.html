@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>RecruitFlow</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <h1>RecruitFlow</h1>
+      <nav>
+        <a href="#" id="nav-dashboard">Dashboard</a> |
+        <a href="#" id="nav-list">Candidates</a> |
+        <a href="#" id="nav-add">Add Candidate</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section id="page-dashboard" class="page">
+        <h2>Dashboard</h2>
+        <div class="card">
+          <canvas id="statusChart" width="400" height="200"></canvas>
+        </div>
+        <div class="stats" id="statsBoxes"></div>
+      </section>
+
+      <section id="page-list" class="page hidden">
+        <h2>Candidate List</h2>
+        <div class="card">
+          <table class="table" id="candidatesTable">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Skills</th>
+                <th>Experience</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="page-add" class="page hidden">
+        <h2>Add Candidate</h2>
+        <div class="card">
+          <form id="addForm">
+            <label>Name<input type="text" id="name" required /></label>
+            <label>Email<input type="email" id="email" /></label>
+            <label
+              >Skills (comma separated)<input type="text" id="skills"
+            /></label>
+            <label
+              >Experience (years)<input type="number" id="exp" min="0"
+            /></label>
+            <button type="submit">Add Candidate</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
